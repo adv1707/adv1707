@@ -124,11 +124,13 @@ I enjoy turning concepts into working projects, understanding the logic behind a
 <!--START_SECTION:waka-->
 
 ```txt
-From: 29 November 2026 - To: 06 December 2026
+From: 30 November 2026 - To: 07 December 2026
 
-Python   7 hrs 12 mins         █████████████████████████   99.80 %
-Bash     0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 %
-Other    0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 %
+Python       9 hrs 10 mins         ████████████████████████▓   98.39 %
+Git Config   8 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.44 %
+Bash         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 %
+CSV          0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 %
+Other        0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 %
 ```
 
 <!--END_SECTION:waka-->
