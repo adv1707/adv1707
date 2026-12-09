@@ -142,11 +142,9 @@ CSV          0 secs                ░░░░░░░░░░░░░░░
 ## 🎯 Current Focus
 
 - [x] Build machine learning projects with Python.
-- [x] Develop and deploy an interactive ML application.
+- [x] Develop and deploy an interactive ML and Gen AI application.
 - [ ] Strengthen DSA and problem-solving skills.
-- [ ] Explore Deep Learning with PyTorch.
-- [ ] Learn more about AI hardware and accelerated computing.
-- [ ] Build projects that combine ECE and AI/ML.
+- [x] Explore Generative AI
 
 ---
 
