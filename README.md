@@ -124,14 +124,15 @@ I enjoy turning concepts into working projects, understanding the logic behind a
 <!--START_SECTION:waka-->
 
 ```txt
-From: 04 December 2026 - To: 11 December 2026
+From: 05 December 2026 - To: 12 December 2026
 
-Python       15 hrs 4 mins         ████████████████████████░   96.10 %
-Text         11 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.24 %
-Git Config   11 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.18 %
-Bash         7 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.81 %
-Markdown     5 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 %
-YAML         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 %
+Python       15 hrs 56 mins        ████████████████████████░   95.81 %
+Git Config   12 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.30 %
+Text         11 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.17 %
+Bash         10 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.07 %
+Markdown     5 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 %
+YAML         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 %
+Other        0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 %
 CSV          0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 %
 ```
 
