@@ -124,16 +124,15 @@ I enjoy turning concepts into working projects, understanding the logic behind a
 <!--START_SECTION:waka-->
 
 ```txt
-From: 07 December 2026 - To: 14 December 2026
+From: 08 December 2026 - To: 15 December 2026
 
-Python       17 hrs 35 mins        ███████████████████████▓░   95.28 %
-Bash         21 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.96 %
-Text         16 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.45 %
-Markdown     5 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 %
-Git Config   4 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.44 %
-JSON         3 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 %
-YAML         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 %
-Other        0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 %
+Python       13 hrs 59 mins        ███████████████████████▓░   94.20 %
+Markdown     20 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.25 %
+Bash         16 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.89 %
+Text         6 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.76 %
+Git Config   4 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 %
+JSON         3 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 %
+Other        0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 %
 ```
 
 <!--END_SECTION:waka-->
